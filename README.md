@@ -28,33 +28,10 @@ My work spans test strategy, people leadership, cross-team coordination, release
 
 ### Projects
 
-| Project | Description | Status |
-|---------|-------------|--------|
-| [NinjaInterceptor](https://github.com/SlobodanBogdanovic/ninja-interceptor) | Local HTTP proxy for API mocking and traffic interception — Node.js, Express, SQLite, WebSocket | Private · access on request |
-| [Retrospective Tool](https://github.com/SlobodanBogdanovic) | Web app for scrum retrospectives with AI-powered insight clustering | Portfolio |
-| [Biblioteka](https://github.com/SlobodanBogdanovic) | Personal home library web app — two user roles, Railway-hosted, SQLite | Portfolio |
+- Check my GitHub portfolio 
 
 ---
 
-### Tech Stack
-
-**Test automation:** Playwright · Cypress · Testcafe · WebdriverIO · Cucumber · Mocha
-**Languages:** TypeScript · JavaScript · Python
-**API:** Postman · Swagger · REST · SOAP UI
-**Delivery:** Jira · Azure DevOps · GitLab · TestRail · Linux
-
----
-
-### Experience
-
-| Role | Company | Period |
-|------|---------|--------|
-| QA Lead & Test Manager, Crew Responsible | KEBA Group, Novi Sad | 2024 – present |
-| Software Test Manager | Continental, Novi Sad | 2023 – 2024 |
-| Senior Test Engineer | Arcadis Gen | 2022 – 2023 |
-| Test Engineer & Scrum Master | Schneider Electric DMS NS | 2013 – 2022 |
-
----
 
 ### Education
 
