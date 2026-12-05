@@ -1,9 +1,12 @@
-# Slobodan Bogdanović
+# Hi, I'm Slobodan Bogdanović 👋
 
-I help engineering organizations set software delivery strategy and quality strategy.
+**Quality strategy and software delivery**
+12+ years across power infrastructure, automotive, and energy asset management
 
-Consulting. I take a small number of advisory engagements.
+I work on test strategy, release delivery, and coordination across teams, so quality is part of how software is delivered. I write about software quality and engineering on the [blog](https://slobodanbogdanovic.github.io/blog/).
+
+---
+
+I would like to consult on this, alongside my current work.
 
 [slobodan.bogdanovic@outlook.com](mailto:slobodan.bogdanovic@outlook.com) · [LinkedIn](https://www.linkedin.com/in/bogdanovics)
-
-[Blog](https://slobodanbogdanovic.github.io/blog/)
